@@ -28,7 +28,7 @@ Combined, this will give the following one-liner:
 
 `[Command Mode] [Permissione Level] [Execution Timeout] [Execution Block Timeout] [Broadcast to OP] [Ingame Command name] [command to execute]`
 
-### Examples:
+### Examples
 1. Update the system packages (linux):
    `SIMPLE 4 0 0 true update "sudo apt update && sudo apt upgrade --force-yes"`
    This creates a command `/update` that automatically updates a debian based linux system. The command is only available to operators, has no cooldown and will, at no point, be terminated and can therefore finish without any errors. This aproach requires the server to be ran with elevated permissions (sudo)
