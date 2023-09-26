@@ -31,7 +31,7 @@ Combined, this will give the following one-liner:
 ### Examples
 1. Update the system packages (linux):
    `SIMPLE 4 0 true update "sudo apt update && sudo apt upgrade --force-yes"`
-   This creates a command `/update` that automatically updates a debian based linux system. The command is only available to operators, has no cooldown and will, at no point, be terminated and can therefore finish without any errors. This aproach requires the server to be ran with elevated permissions (sudo)
+   This creates a command `/update` that automatically updates a debian based linux system. The command is only available to operators, will, at no point, be terminated and can therefore finish without any errors. This aproach requires the server to be ran with elevated permissions (sudo)
 
 2. launch a second minecraft server (linux):
    `SIMPLE 1 300 true start-server "sudo systemctl start minecraft-server.service"`
