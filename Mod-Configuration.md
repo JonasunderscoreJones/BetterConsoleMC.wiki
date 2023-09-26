@@ -14,8 +14,6 @@ This config file features the ingame command configuration
 - Execute Timeout
    - `0`: the command can run forever and will not be terminated at any point - stopping the server will terminate the process
    - `>0`: the command will be terminated after the given amount of seconds
-- Execution Block Timeout
-   - `>=0`: The timeout of the command until it can be ran again
 - Broadcast to OP
    - `true`: server operators will be notified that the command was ran by a user and can see who ran it
    - `false`: server operators will not be notified; the action will still appear in the server logs
