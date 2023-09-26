@@ -24,15 +24,17 @@ This config file features the ingame command configuration
 
 Combined, this will give the following one-liner:
 
-`[Command Mode] [Permissione Level] [Execution Timeout] [Execution Block Timeout] [Broadcast to OP] [Ingame Command name] [command to execute]`
+`[Command Mode] [Permissione Level] [Execution Timeout] [Broadcast to OP] [Ingame Command name] [command to execute]`
+
+### NOTICE: In version 0.0.1+alpha04 and below, there was an unused ExecutionBlockTimeout property. To update to newer versions, migrate the config file by removing the last number before the `true`/`false`.
 
 ### Examples
 1. Update the system packages (linux):
-   `SIMPLE 4 0 0 true update "sudo apt update && sudo apt upgrade --force-yes"`
+   `SIMPLE 4 0 true update "sudo apt update && sudo apt upgrade --force-yes"`
    This creates a command `/update` that automatically updates a debian based linux system. The command is only available to operators, has no cooldown and will, at no point, be terminated and can therefore finish without any errors. This aproach requires the server to be ran with elevated permissions (sudo)
 
 2. launch a second minecraft server (linux):
-   `SIMPLE 1 0 300 true start-server "sudo systemctl start minecraft-server.service"`
+   `SIMPLE 1 300 true start-server "sudo systemctl start minecraft-server.service"`
    This creates a command `/start-server` that automatically starts a minecraft server using the `systemctl` utility. This requires a setup of the service file in `/etc/systemd/system/`
 
 There can only be a single command per line.
