@@ -1,4 +1,4 @@
 ### Welcome to the BetterConsoleMC wiki!
 
 The wiki has moved!
-Go to [https://wiki.jonasjones.dev/BetterConsoleMC](https://wiki.jonasjones.dev/BetterConsoleMC)
+Go to [/docs.jonasjones.dev/betterconsolemc](https://docs.jonasjones.dev/betterconsolemc)
